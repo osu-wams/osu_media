@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Drupal\osu_media\Entity\Bundle;
 
 use Drupal\Core\Entity\EntityStorageInterface;
