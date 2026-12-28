@@ -47,7 +47,8 @@ class OsuMediaHooks {
   /**
    * Implements hook_ENTITY_TYPE_delete().
    *
-   * Uplifted from https://www.drupal.org/project/drupal/issues/3096845#comment-15077229
+   * Uplifted from
+   * https://www.drupal.org/project/drupal/issues/3096845#comment-15077229
    */
   #[Hook('media_delete')]
   public function mediaDelete(MediaInterface $media): void {

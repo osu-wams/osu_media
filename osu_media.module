@@ -21,8 +21,6 @@ function osu_media_entity_bundle_info_alter(array &$bundles): void {
 
 /**
  * Implements hook_ENTITY_TYPE_delete().
- *
- * Uplifted from https://www.drupal.org/project/drupal/issues/3096845#comment-15077229
  */
 #[LegacyHook()]
 function osu_media_media_delete(Media $media_entity) {
