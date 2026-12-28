@@ -2,8 +2,8 @@ name: OSU Media
 type: module
 description: Media related configs and settings.
 package: OSU
-version: 1.0.14
-core_version_requirement: ^10 || ^11
+version: 1.1.0
+core_version_requirement: ^11 || ^12
 dependencies:
   - core:media
   - dropzonejs:dropzonejs
