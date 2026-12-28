@@ -7,29 +7,16 @@
 
 declare(strict_types=1);
 
-use Drupal\Core\Datetime\DrupalDateTime;
 use Drupal\Core\Hook\Attribute\LegacyHook;
-use Drupal\file\Entity\File;
 use Drupal\media\Entity\Media;
-use Drupal\osu_media\Entity\Bundle\MediaImage;
+use Drupal\osu_media\Hook\OsuMediaHooks;
 
 /**
  * Implements hook_entity_bundle_info_alter().
  */
 #[LegacyHook()]
 function osu_media_entity_bundle_info_alter(array &$bundles): void {
-  /*
-   * Add a bundle wrapper for Media Image to force the Thumbnail alt text to
-   * update.
-   *
-   * Corresponding issues
-   * https://www.drupal.org/project/drupal/issues/3232414
-   * https://www.drupal.org/project/drupal/issues/2983456
-   * https://www.drupal.org/project/drupal/issues/3088168
-   */
-  if (isset($bundles['media']['image'])) {
-    $bundles['media']['image']['class'] = MediaImage::class;
-  }
+  Drupal::service(OsuMediaHooks::class)->mediaBundleInfoAlter($bundles);
 }
 
 /**
@@ -39,17 +26,5 @@ function osu_media_entity_bundle_info_alter(array &$bundles): void {
  */
 #[LegacyHook()]
 function osu_media_media_delete(Media $media_entity) {
-  $temporary_max_age = Drupal::config('system.file')->get('temporary_maximum_age');
-  $source_value = $media_entity->getSource()->getSourceFieldValue($media_entity);
-
-  if (!$source_value) {
-    return;
-  }
-  $file_entity = File::load($source_value);
-
-  $seconds = $temporary_max_age + 1;
-  $past_date = new DrupalDateTime("-{$seconds} seconds");
-  $file_entity->setChangedTime($past_date->getTimestamp())->save();
-
-  file_cron();
+  Drupal::service(OsuMediaHooks::class)->mediaDelete($media_entity);
 }
