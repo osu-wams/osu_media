@@ -848,16 +848,16 @@
         },
         {
             "name": "friendsoftwig/twigcs",
-            "version": "v6.6.1",
+            "version": "v6.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/friendsoftwig/twigcs.git",
-                "reference": "cebf24a0c5826ad2f6b1a56a89ea4c9648f795da"
+                "reference": "f74cacad830fe4de82f00a067d7f5da21cadf2e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/friendsoftwig/twigcs/zipball/cebf24a0c5826ad2f6b1a56a89ea4c9648f795da",
-                "reference": "cebf24a0c5826ad2f6b1a56a89ea4c9648f795da",
+                "url": "https://api.github.com/repos/friendsoftwig/twigcs/zipball/f74cacad830fe4de82f00a067d7f5da21cadf2e1",
+                "reference": "f74cacad830fe4de82f00a067d7f5da21cadf2e1",
                 "shasum": ""
             },
             "require": {
@@ -866,7 +866,7 @@
                 "ext-json": "*",
                 "ext-mbstring": "*",
                 "ext-simplexml": "*",
-                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
                 "symfony/console": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0",
                 "symfony/filesystem": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0",
                 "symfony/finder": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0"
@@ -897,33 +897,36 @@
             "description": "Checkstyle automation for Twig",
             "support": {
                 "issues": "https://github.com/friendsoftwig/twigcs/issues",
-                "source": "https://github.com/friendsoftwig/twigcs/tree/v6.6.1"
+                "source": "https://github.com/friendsoftwig/twigcs/tree/v6.7.0"
             },
-            "time": "2026-01-23T11:42:09+00:00"
+            "time": "2026-12-02T11:31:36+00:00",
+            "published-time": "2026-12-02T11:31:42+00:00"
         },
         {
             "name": "j13k/yaml-lint",
-            "version": "1.1.7",
+            "version": "1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/j13k/yaml-lint.git",
-                "reference": "72435d04c7df3827755d1a983619343f99ad0b96"
+                "reference": "ca08ae0fbc413e4d38fd036f39cf7c5e9f4648eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/j13k/yaml-lint/zipball/72435d04c7df3827755d1a983619343f99ad0b96",
-                "reference": "72435d04c7df3827755d1a983619343f99ad0b96",
+                "url": "https://api.github.com/repos/j13k/yaml-lint/zipball/ca08ae0fbc413e4d38fd036f39cf7c5e9f4648eb",
+                "reference": "ca08ae0fbc413e4d38fd036f39cf7c5e9f4648eb",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "php": ">=5.6",
-                "symfony/yaml": "^2 || ^3 || ^4 || ^5 || ^6 || ^7"
+                "symfony/yaml": "^2 || ^3 || ^4 || ^5 || ^6 || ^7 || ^8"
             },
             "require-dev": {
+                "captainhook/captainhook": "^5",
                 "phpstan/phpstan": "^2",
-                "phpunit/phpunit": "^11",
-                "symplify/easy-coding-standard": "^12"
+                "phpunit/phpunit": "^12",
+                "ramsey/conventional-commits": "^1",
+                "symplify/easy-coding-standard": "^13"
             },
             "bin": [
                 "bin/yaml-lint"
@@ -952,19 +955,24 @@
             "description": "A compact command line utility for checking YAML file syntax",
             "homepage": "https://github.com/j13k/yaml-lint",
             "keywords": [
+                "ci",
                 "cli",
                 "lint",
+                "linter",
                 "symfony",
                 "syntax",
                 "utility",
+                "validator",
                 "yaml",
                 "yml"
             ],
             "support": {
                 "issues": "https://github.com/j13k/yaml-lint/issues",
-                "source": "https://github.com/j13k/yaml-lint/tree/1.1.7"
+                "security": "https://github.com/j13k/yaml-lint/security/policy",
+                "source": "https://github.com/j13k/yaml-lint"
             },
-            "time": "2025-10-24T05:58:08+00:00"
+            "time": "2026-11-21T01:55:55+00:00",
+            "published-time": "2026-11-21T04:02:45+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
